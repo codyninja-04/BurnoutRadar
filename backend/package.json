@@ -1,0 +1,21 @@
+{
+  "name": "burnout-radar-backend",
+  "version": "1.0.0",
+  "description": "Burnout Radar API - reads GitHub history and computes a developer burnout risk score",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "smoke": "node scripts/smoke.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.52.0"
+  }
+}
