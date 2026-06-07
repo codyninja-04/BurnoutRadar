@@ -1,0 +1,110 @@
+.card {
+  padding: 24px;
+}
+
+.head {
+  margin-bottom: 20px;
+}
+.subhead {
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dayRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dayLabel {
+  width: 34px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-faint);
+  flex-shrink: 0;
+}
+.weekendLabel {
+  color: var(--text-dim);
+}
+
+.cells {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  gap: 3px;
+  flex: 1;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border-radius: 3px;
+  transition: transform 0.1s ease;
+}
+.cell:hover {
+  transform: scale(1.25);
+  z-index: 2;
+}
+
+.axis {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+.spacer {
+  width: 34px;
+  flex-shrink: 0;
+}
+.axisTicks {
+  position: relative;
+  flex: 1;
+  height: 16px;
+}
+.tick {
+  position: absolute;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-faint);
+  transform: translateX(-50%);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.legendLabel {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--text-faint);
+}
+.legendCell {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+}
+.lateNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--text-faint);
+}
+.lateDot {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: rgba(224, 99, 90, 0.7);
+  outline: 1px solid rgba(224, 99, 90, 0.45);
+}
