@@ -1,0 +1,65 @@
+.card {
+  padding: 22px 22px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.subhead {
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.deltaTag {
+  font-family: var(--mono);
+  font-size: 12px;
+  border: 1px solid var(--border-bright);
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+.bad {
+  color: var(--critical);
+  border-color: rgba(224, 99, 90, 0.4);
+}
+.good {
+  color: var(--healthy);
+  border-color: rgba(94, 201, 138, 0.4);
+}
+.neutral {
+  color: var(--text-faint);
+}
+
+.tip {
+  background: var(--surface-2);
+  border: 1px solid var(--border-bright);
+  border-radius: 9px;
+  padding: 8px 12px;
+  box-shadow: var(--shadow);
+}
+.tipDate {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--text-faint);
+  letter-spacing: 0.08em;
+}
+.tipScore {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.tipLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
